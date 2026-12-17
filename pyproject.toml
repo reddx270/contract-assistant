@@ -1,0 +1,33 @@
+[project]
+name = "contract-assistant"
+version = "0.1.0"
+description = "Offline-first assistant that assesses contractor claims against a construction contract and drafts clause-cited replies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "nltk",
+    "python-docx",
+    "sentence-transformers",
+    "torch",
+    "streamlit",
+    "ollama",
+]
+
+[project.optional-dependencies]
+cloud = ["openai", "anthropic"]          # demo mode only: sends clauses and letters to the provider
+
+[tool.uv]
+package = false                          # scripts, not an installable package
+
+# CPU-only torch: avoids a ~2 GB CUDA download. Remove these two blocks if you have an NVIDIA GPU.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

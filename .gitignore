@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.secrets/
+.env
+*.key
+workspaces/
+letters/
+data_contracts/
+samples/letters/*_advice.*
+emb_*.npy
+.streamlit/secrets.toml
+*:Zone.Identifier
+*:Zone.Identifier

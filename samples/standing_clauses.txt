@@ -1,0 +1,6 @@
+# Clauses that bear on most claims under this contract. One clause id per line.
+# Supplied to the model for every claim. Edit freely; lines starting with # are ignored.
+GCC 5.8   # site, risks and conditions deemed inspected
+GCC 5.9   # sufficiency of tender
+GCC 5.27  # compliance with statutes and authorities
+SCC 23    # compensation by extension of time only

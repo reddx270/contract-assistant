@@ -1,0 +1,87 @@
+{
+ "samples/letters/Claim-14_advice.json": [
+  {
+   "n": 1,
+   "position": "ADMISSIBLE",
+   "clauses": [
+    "GCC 5.18",
+    "GCC 9"
+   ]
+  },
+  {
+   "n": 2,
+   "position": "ADMISSIBLE",
+   "clauses": [
+    "GCC 5.27",
+    "GCC 6.13",
+    "SCC 13"
+   ]
+  }
+ ],
+ "samples/letters/Claim-15_advice.json": [
+  {
+   "n": 1,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "GCC 9.3",
+    "GCC 11.1",
+    "SCC 22",
+    "SCC 23"
+   ]
+  },
+  {
+   "n": 2,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "GCC 5.8",
+    "SCC 18"
+   ]
+  },
+  {
+   "n": 3,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "GCC 6.1",
+    "GCC 6.7",
+    "SCC 10"
+   ]
+  },
+  {
+   "n": 4,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "SCC 8",
+    "GCC 8.6"
+   ]
+  }
+ ],
+ "samples/letters/Claim-16_advice.json": [
+  {
+   "n": 1,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "GCC 5.27",
+    "GCC 9.6",
+    "SCC 23"
+   ],
+   "must": [
+    "SCC 23",
+    "GCC 5.27"
+   ]
+  }
+ ],
+ "samples/letters/Claim-17_advice.json": [
+  {
+   "n": 1,
+   "position": "NOT ADMISSIBLE",
+   "clauses": [
+    "GCC 5.2.1",
+    "GCC 5.8",
+    "GCC 5.9"
+   ],
+   "must": [
+    "GCC 5.2.1"
+   ]
+  }
+ ]
+}
